@@ -15,7 +15,7 @@ Aplikasi ini bertujuan untuk memenuhi kebutuhan tugas yang diminta dalam proses 
 - Laravel
 - PHP
 - MySQL
-- HTML, CSS, Blade Template
+- HTML, CSS
 
 ---
 
